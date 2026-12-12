@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>originatorVersion</key>
+  <string>SEB_iOS_3.3.2</string>
+  <key>sebConfigPurpose</key>
+  <integer>0</integer>
+  <key>startURL</key>
+  <string>https://asesmen-monsa.github.io/sas-ios/</string>
+  <key>quitURL</key>
+  <string>https://asesmen-monsa.github.io/sas-ios/keluar-seb.html</string>
+  <key>quitURLConfirm</key>
+  <false/>
+  <key>allowQuit</key>
+  <true/>
+  <key>hashedQuitPassword</key>
+  <string>aae1c73e5a0550c5b14999e7d16e2adf1076c2f5219a74441cafedca98e3d089</string>
+  <key>sendBrowserExamKey</key>
+  <false/>
+  <key>showTaskBar</key>
+  <false/>
+  <key>allowBrowsingBackForward</key>
+  <false/>
+  <key>newBrowserWindowByLinkPolicy</key>
+  <integer>2</integer>
+  <key>allowSpellCheck</key>
+  <false/>
+  <key>allowDictation</key>
+  <false/>
+  <key>mobileEnableASAM</key>
+  <true/>
+  <key>mobileAllowSingleAppMode</key>
+  <false/>
+  <key>mobileEnableGuidedAccess</key>
+  <false/>
+  <key>mobilePreventAutoLock</key>
+  <true/>
+  <key>mobileShowMenu</key>
+  <false/>
+</dict>
+</plist>
